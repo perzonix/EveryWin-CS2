@@ -1,0 +1,8 @@
+pymem
+pyMeow
+customtkinter
+Pillow
+pywin32
+pyserial
+keyboard
+requests
